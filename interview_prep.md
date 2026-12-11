@@ -1,302 +1,66 @@
-\# Interview Preparation
+# Junior Data Analyst – Interview Preparation
 
+## Part 1: Technical Interview Questions
 
+### 1. Tell me about yourself.
 
-\*\*Candidate:\*\* Debra Nduku
+I am a Biomedical Engineering graduate from Kenyatta University with a First Class Honours degree. Through my academic projects and practical experience, I developed an interest in using data to understand problems and support decision-making. I have been building my data analytics skills using Python, SQL and Looker. I have worked on projects involving data cleaning, exploratory analysis, SQL queries, statistical analysis and dashboard development. I am particularly interested in applying data analytics to healthcare and business problems, and I am looking forward to growing as a Junior Data Analyst.
 
-\*\*Career Focus:\*\* Entry-Level Data Analyst
+### 2. What is the difference between an INNER JOIN and a LEFT JOIN in SQL?
 
+An INNER JOIN returns only records that have matching values in both tables. A LEFT JOIN returns all records from the left table, including those without a match in the right table. Where there is no match, the right table's columns contain NULL values.
 
+For example, if I wanted to retrieve all customers, including those who have not placed any orders, I would use a LEFT JOIN between the customers and orders tables.
 
-This document contains preparation for five technical interview questions and two behavioural interview questions using the STAR method. The answers demonstrate my understanding of data analytics concepts and how I apply them to practical situations.
+### 3. How would you handle missing values in a dataset?
 
+I would first investigate the extent and pattern of the missing values to understand which columns are affected and whether there is a reason for the missing data. I would check the original source to establish whether the information can be recovered.
 
+If it cannot be recovered, I would consider an appropriate approach depending on the nature of the data. This could involve removing records where appropriate, using a suitable imputation method, or retaining missing values if replacing them could introduce bias. I would document the approach and validate the dataset after cleaning.
 
-\## Part 1: Technical Interview Questions and Answers
+### 4. If a dataset contains an extremely high salary value, would you use the mean or median to describe typical salaries?
 
+I would use the median because it is less affected by extreme values and outliers than the mean. A very high salary can significantly increase the mean, making it less representative of what a typical employee earns. The median gives a better indication of the middle salary in a skewed distribution.
 
+### 5. A company's sales have declined by 25%. How would you investigate the problem?
 
-\### 1. SQL: How would you combine information from multiple tables, and how would you decide which JOIN to use?
+I would begin by checking the accuracy and completeness of the sales data to ensure that the decline is not caused by missing or incorrectly recorded transactions.
 
+Next, I would compare sales over the previous three to five years, including the same period in previous years, to identify trends and possible seasonal patterns. I would break the data down by product, branch, region and sales period to identify where the decline is occurring.
 
+I would also investigate possible contributing factors such as changes in pricing, stock availability, customer demand, transaction volumes and marketing activities. Finally, I would present the findings using clear visualisations and recommend practical actions based on the evidence.
 
-\*\*Answer:\*\*
+---
 
+## Part 2: Behavioural Questions – STAR Method
 
+### 1. Tell me about a time you had to solve a problem.
 
-I would use SQL JOIN operations to combine related information from different tables using a common column, such as a customer ID or transaction ID.
+**Situation:** During my internship at The Nairobi Hospital, a nurse reported that a patient monitor was not displaying ECG readings.
 
+**Task:** I needed to investigate the problem and establish whether the issue was caused by the monitor itself or by an external factor.
 
+**Action:** I started with a visual inspection of the monitor to check for any physical damage. Since I did not identify any visible faults, I connected it to a vital signs simulator to test its functionality. The monitor performed correctly during the test, so I proceeded to inspect the ECG leads and their placement on the patient. I identified that the leads had not been correctly positioned.
 
-The JOIN I choose depends on the information I want to retrieve:
+**Result:** I identified the cause of the problem as incorrect ECG lead placement rather than a fault in the monitor. This experience reinforced the importance of following a systematic troubleshooting process instead of immediately assuming that equipment is defective.
 
+### 2. Tell me about a time you faced a challenge while working on a project.
 
+**Situation:** During my data analytics capstone project, *Closing Africa's Tuberculosis Detection Gap*, I worked with data that needed to be prepared and analysed before meaningful insights could be generated.
 
-\- \*\*INNER JOIN:\*\* Returns only records with matching values in both tables.
+**Task:** My responsibility was to prepare the data, investigate patterns in tuberculosis detection across African countries and communicate the findings clearly.
 
-\- \*\*LEFT JOIN:\*\* Returns all records from the left table and matching records from the right table. Unmatched records from the right table appear as NULL.
+**Action:** I used Python to clean and prepare the dataset, SQL to retrieve and organise the information required for analysis, and Looker to develop a dashboard. I also examined trends across countries and over time, while considering the limitations of the available data.
 
-\- \*\*RIGHT JOIN:\*\* Returns all records from the right table and matching records from the left table.
+**Result:** I developed an analytical dashboard that made the findings easier to explore and communicate. The project strengthened my ability to work through a data preparation challenge, use different analytical tools in sequence and translate findings into a visual format that can support decision-making.
 
-\- \*\*FULL OUTER JOIN:\*\* Returns all records from both tables, including unmatched records.
+---
 
+## Part 3: Interview Preparation Reminders
 
-
-For example, if I wanted to analyse customer transactions, I could join a customers table with a transactions table using the customer ID.
-
-
-
-```sql
-
-SELECT
-
-&#x20;   c.customer\_id,
-
-&#x20;   c.customer\_name,
-
-&#x20;   t.transaction\_amount
-
-FROM customers AS c
-
-LEFT JOIN transactions AS t
-
-&#x20;   ON c.customer\_id = t.customer\_id;
-
-```
-
-
-
-I would use a LEFT JOIN if I wanted to retain all customers, including those who had not made any transactions.
-
-
-
-\### 2. Data Cleaning: What steps would you take when given an unfamiliar dataset?
-
-
-
-\*\*Answer:\*\*
-
-
-
-I would begin by understanding the dataset and the objective of the analysis before making any changes.
-
-
-
-My approach would involve:
-
-
-
-1\. \*\*Inspecting the data:\*\* Examine the number of rows and columns, column names, data types, and sample records.
-
-2\. \*\*Checking missing values:\*\* Identify which columns contain missing information and assess how it could affect the analysis.
-
-3\. \*\*Checking duplicates:\*\* Determine whether duplicate records exist and whether they represent genuine repeated observations or data-entry errors.
-
-4\. \*\*Identifying inconsistencies:\*\* Check for inconsistent date formats, spelling variations, incorrect data types, and invalid values.
-
-5\. \*\*Investigating outliers:\*\* Determine whether unusual values are genuine observations or errors.
-
-6\. \*\*Validating the cleaned data:\*\* Recheck the dataset to confirm that the cleaning process has not introduced additional problems.
-
-
-
-I would avoid automatically deleting missing values or outliers. The appropriate treatment depends on the dataset, the research question, and the potential effect on the findings.
-
-
-
-\### 3. Statistics: How would you decide whether to use the mean or median when analysing data?
-
-
-
-\*\*Answer:\*\*
-
-
-
-Both the mean and median measure central tendency, but they behave differently when a dataset contains extreme values.
-
-
-
-The mean is calculated by adding all observations and dividing by the number of observations. The median is the middle value after arranging observations in order.
-
-
-
-I would consider the distribution of the data before choosing between them.
-
-
-
-For example, when analysing household income, a few extremely high incomes could increase the mean and make it less representative of a typical household. In that situation, the median would provide a better indication of the typical income.
-
-
-
-However, if the data is relatively symmetrical and does not contain influential outliers, the mean can be an appropriate summary.
-
-
-
-I would also consider presenting both measures when that provides a more complete understanding of the dataset.
-
-
-
-\### 4. Statistical Interpretation: How would you determine whether a result from an analysis is statistically significant?
-
-
-
-\*\*Answer:\*\*
-
-
-
-I would start by defining the null hypothesis and alternative hypothesis.
-
-
-
-The null hypothesis generally represents the assumption that there is no difference or relationship, while the alternative hypothesis represents the effect or relationship being investigated.
-
-
-
-I would then select an appropriate statistical test based on the research question, data type, and assumptions.
-
-
-
-After conducting the test, I would interpret the p-value using a predetermined significance level, commonly 0.05.
-
-
-
-\- If the p-value is below 0.05, I would reject the null hypothesis at the 5% significance level.
-
-\- If the p-value is at least 0.05, I would fail to reject the null hypothesis.
-
-
-
-However, statistical significance does not automatically mean that a finding is practically important. I would also examine the effect size, confidence intervals, sample size, and context of the analysis.
-
-
-
-For example, in my student performance analysis, I compared average scores between public and private schools and used a statistical test to assess whether the observed difference was statistically significant.
-
-
-
-\### 5. Analytical Problem-Solving: A business reports a sudden decline in sales. How would you investigate it?
-
-
-
-\*\*Answer:\*\*
-
-
-
-I would approach the problem systematically, starting by confirming that the decline is genuine rather than a data reporting issue.
-
-
-
-First, I would validate the sales data and check for missing transactions, duplicate records, changes in reporting systems, or incorrect date entries.
-
-
-
-Next, I would compare sales across different periods to establish when the decline began and how significant it is.
-
-
-
-I would then break down the data to identify where the decline is concentrated, looking at:
-
-
-
-\- Product categories and individual products.
-
-\- Branches or geographical locations.
-
-\- Customer segments.
-
-\- Sales representatives.
-
-\- Daily, weekly, or monthly patterns.
-
-
-
-Once I identify the affected areas, I would investigate possible explanations such as stock shortages, pricing changes, seasonality, reduced demand, or increased competition.
-
-
-
-Finally, I would communicate the findings and recommend actions supported by the evidence. For example, if the decline is mainly associated with stock shortages in particular products, I would recommend reviewing inventory management and restocking processes.
-
-
-
-\---
-
-
-
-\## Part 2: Behavioural Interview Questions – STAR Method
-
-
-
-\### 1. Tell me about a time you identified and resolved a technical problem.
-
-
-
-\*\*Situation:\*\*
-
-
-
-During my biomedical engineering internship at Nairobi Hospital, a patient monitor was not displaying ECG readings.
-
-
-
-\*\*Task:\*\*
-
-
-
-We needed to establish whether the problem was caused by a fault in the monitor or an issue with the ECG leads and their connections.
-
-
-
-\*\*Action:\*\*
-
-
-
-We tested the monitor using a vital signs simulator to verify whether it could receive and display ECG signals correctly. The monitor performed normally during the test, indicating that the equipment itself was functioning. We then investigated the ECG connections and identified incorrect ECG lead placement as the source of the problem.
-
-
-
-\*\*Result:\*\*
-
-
-
-We established that the monitor was operational and that the issue was related to ECG lead placement rather than an internal equipment fault. This experience reinforced the importance of systematic troubleshooting and using appropriate test equipment before recommending repairs or replacing components.
-
-
-
-\### 2. Tell me about a challenging project you worked on and how you approached it.
-
-
-
-\*\*Situation:\*\*
-
-
-
-As part of my data analytics training, I worked on my capstone project titled \*Closing Africa's Tuberculosis Detection Gap\*. The project focused on understanding the gap between estimated tuberculosis cases and cases detected and reported across Africa.
-
-
-
-\*\*Task:\*\*
-
-
-
-I needed to analyse relevant data, identify meaningful patterns, and communicate findings that could help explain the scale of the tuberculosis detection gap.
-
-
-
-\*\*Action:\*\*
-
-
-
-I structured my analysis around the research question, examined relevant tuberculosis indicators, compared trends over time and across countries, and used data visualisations to communicate the findings. I also considered the limitations of the available data when interpreting the results.
-
-
-
-\*\*Result:\*\*
-
-
-
-The analysis showed that tuberculosis treatment coverage increased from 47% in 2015 to 74% in 2023, while approximately 666,000 cases remained undetected in 2023. The project strengthened my ability to analyse data, interpret findings, and connect analytical results to a real-world public health challenge.
-
-
-
-
-
+- Structure behavioural answers using Situation, Task, Action and Result.
+- Explain the reasoning behind technical decisions, not just the final answer.
+- Use examples from academic projects and biomedical engineering experience.
+- Explain technical findings in language that a non-technical audience can understand.
+- Be honest about the tools and methods used in each project.
+- Quantify results where reliable figures are available.

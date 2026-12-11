@@ -42,6 +42,42 @@ This repository contains my career preparation materials:
 
 
 
+\## GitHub Portfolio
+
+
+
+My GitHub profile features three pinned projects that demonstrate my data analytics skills:
+
+
+
+1\. \*\*\[Closing Africa's Tuberculosis Detection Gap](https://github.com/Debra-7/plp-capstone-c-debra-nduku)\*\* – Capstone project exploring tuberculosis detection patterns across African countries.
+
+2\. \*\*\[PesaPap Growth Analytics](https://github.com/Debra-7/plp-da-a7-pesapap-growth-analytics)\*\* – User activation, transaction analysis and A/B testing using SQL.
+
+3\. \*\*\[Student EDA and Board Report](https://github.com/Debra-7/plp-da-a4-student-eda-and-board-report)\*\* – Exploratory data analysis and statistical comparisons.
+
+
+
+These projects are pinned on my GitHub profile to make my portfolio accessible to recruiters and reviewers.
+
+
+
+\## LinkedIn
+
+
+
+\*\*LinkedIn Profile:\*\* \[Debra Nduku](https://www.linkedin.com/in/debra-nduku-371a29278/)
+
+
+
+\*\*LinkedIn Headline:\*\* Graduate Biomedical Engineer | Data Analyst | IoT \& Automation Enthusiast
+
+
+
+
+
+
+
 \## Contact
 
 
